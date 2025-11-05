@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+    scrollbar-width: thin;
+}
+
+.hero {
+    background: #057578;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.hero nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+
+.hero nav h4 a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.hero nav ul {
+    display: flex;
+    list-style: none;
+    gap: 12px;
+}
+
+.hero nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.toggle {
+    display: none;
+}
+
+#hero {
+    height: 90vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('./images/heroImg.png') no-repeat center center/cover;
+}
+
+#hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    width: 60%;
+}
+
+#hero a,
+#about .about-text a{
+    padding: 0.8rem 1.5rem;
+    background: #fff;
+    color: #057578;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: #057578 2px solid;
+}
+
+#about {
+    padding: 4rem 2rem;
+    background: #f4f4f4;
+}
+
+#about div {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#about img {
+    width: 300px;
+    border-radius: 10px;
+    border: #057578 2px solid;
+    padding: 5px;
+}
+
+#about .about-text {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+#about .about-text h2 {
+    margin-bottom: 1rem;
+}
+
+#about .about-text p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.services-intro {
+    text-align: center;
+    margin: 3rem;
+}
+
+.services-intro h2 {
+    margin-bottom: 0.5rem;
+    font-size: 32px;
+    border-bottom: #057578 1px solid;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.services-intro p {
+    max-width: 900px;
+    font-size: 16px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.services-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    width: 90%;
+    margin: 2rem auto;
+}
+
+.services-container > div img {
+    width: 500px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.service-cards {
+    padding: 2rem;
+    text-align: start;
+}
+
+.service-cards h3 {
+    margin-bottom: 0.5rem;
+}
+
+.service-cards p {
+    line-height: 1.6;
+}
+
+.service-cards a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #057578;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.service-cards a:hover {
+    border: #045454 0.5px solid;
+    background: #fff;
+    color: #057578;
+    transition: 200ms;
+}
+
+.service-cards .card {
+    padding: 1rem 0;
+}
+
+/* Overall container */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: start;
+    /* min-height: 100vh; */
+    padding: 2rem;
+    background: linear-gradient(135deg, #f8f9fa, #e8f1f2);
+    font-family: 'Poppins', sans-serif;
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* Heading */
+  .contact-container h2 {
+    font-size: 2.2rem;
+    color: #033f3f;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+    position: relative;
+  }
+
+  .contact-text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-bottom: 2rem;
+    max-width: 500px;
+  }
+  
+  /* Form container */
+  .contact-container form {
+    width: 100%;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .contact-container form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Input fields */
+  .contact-container form input,
+  .contact-container form textarea {
+    padding: 12px 15px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+    color: #333;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .contact-container form input:focus,
+  .contact-container form textarea:focus {
+    border-color: #057578;
+    box-shadow: 0 0 5px rgba(5, 117, 120, 0.4);
+  }
+  
+  /* Textarea height */
+  .contact-container form textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  
+  /* Submit button */
+  .contact-container form button {
+    background: #057578;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .contact-container form button:hover {
+    background: #045c5f;
+    transform: scale(1.02);
+  }
+  
+footer {
+    background: #057578;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 768px) {
+    .hero nav ul {
+        display: none;
+        flex-direction: column;
+        background: #057578;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        width: 150px;
+        border: 1px solid #fff;
+        border-radius: 5px;
+    }
+
+    .toggle {
+        display: block;
+        font-size: 2rem;
+        cursor: pointer;
+        font-weight: 800;
+    }
+
+    .services-container {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+}
+
+@media (max-width: 1020px) {
+    .services-container {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .service-cards {
+        padding: 0.5rem 0;
+        text-align: start;
+    }
+
+    .services-container > div img {
+        width: 100%;
+        border-radius: 10px;
+    }
+}
